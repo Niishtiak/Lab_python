@@ -1,0 +1,134 @@
+{
+  "source_url": "https://ticketpro.by/",
+  "total_items": 20,
+  "stats": {
+    "by_category": {
+      "Анонсы": 18,
+      "Акции": 2
+    },
+    "most_active_date": "17 декабря 2026 (3 публикаций)",
+    "unique_dates": 10
+  },
+  "items": [
+    {
+      "category": "Анонсы",
+      "date": "04 ноября 2026",
+      "title": "Как войти в личный кабинет и найти прошлые заказы на новом сайте Тикетпро?",
+      "url": "https://ticketpro.by/ru/posts/announcement/kak-vojti-v-lichnyj-kabinet-i-najti-proshlye-zakazy-na-novom-sajte-tiketpro"
+    },
+    {
+      "category": "Анонсы",
+      "date": "22 декабря 2026",
+      "title": "«Дискотека СССР» вернётся на «Минск-Арену» 27 февраля",
+      "url": "https://ticketpro.by/ru/posts/announcement/diskoteka-sssr-vernyotsya-na-minsk-arenu-27-fevralya"
+    },
+    {
+      "category": "Анонсы",
+      "date": "22 декабря 2026",
+      "title": "МОТ выступит на «Минск-Арене» два дня подряд",
+      "url": "https://ticketpro.by/ru/posts/announcement/mot-vystupit-na-minsk-arene-dva-dnya-podryad"
+    },
+    {
+      "category": "Анонсы",
+      "date": "21 декабря 2026",
+      "title": "«Под небом Парижа»: вечер французского шансона пройдёт в Минске",
+      "url": "https://ticketpro.by/ru/posts/announcement/pod-nebom-parizha-vecher-francuzskogo-shansona-projdyot-v-minske"
+    },
+    {
+      "category": "Анонсы",
+      "date": "18 декабря 2026",
+      "title": "«Дискотека Авария» выступит с большим сольным концертом в Минске",
+      "url": "https://ticketpro.by/ru/posts/announcement/diskoteka-avariya-vystupit-s-bolshim-solnym-koncertom-v-minske"
+    },
+    {
+      "category": "Анонсы",
+      "date": "18 декабря 2026",
+      "title": "Золотой голос Enigma Andru Donalds выступит в Минске",
+      "url": "https://ticketpro.by/ru/posts/announcement/zolotoj-golos-enigma-andru-donalds-vystupit-v-minske"
+    },
+    {
+      "category": "Анонсы",
+      "date": "17 декабря 2026",
+      "title": "КЁРЛИНГ НА МИНСК-АРЕНЕ",
+      "url": "https://ticketpro.by/ru/posts/announcement/kyorling-na-minsk-arene"
+    },
+    {
+      "category": "Анонсы",
+      "date": "17 декабря 2026",
+      "title": "AKCENT впервые выступит в Минске с сольным концертом",
+      "url": "https://ticketpro.by/ru/posts/announcement/akcent-vpervye-vystupit-v-minske-s-solnym-koncertom"
+    },
+    {
+      "category": "Анонсы",
+      "date": "17 декабря 2026",
+      "title": "NIKAMUZA отправится в тур с рок-метал-шоу по городам Беларуси",
+      "url": "https://ticketpro.by/ru/posts/announcement/nikamuza-otpravitsya-v-tur-s-rok-metal-shou-po-gorodam-belarusi"
+    },
+    {
+      "category": "Анонсы",
+      "date": "16 декабря 2026",
+      "title": "GAZAN отправится в тур по Беларуси",
+      "url": "https://ticketpro.by/ru/posts/announcement/gazan-otpravitsya-v-tur-po-belarusi"
+    },
+    {
+      "category": "Анонсы",
+      "date": "16 декабря 2026",
+      "title": "Риккардо Форези и оркестр имени М.Я. Финберга выступят в Минске",
+      "url": "https://ticketpro.by/ru/posts/announcement/rikkardo-forezi-i-orkestr-imeni-m-ya-finberga-vystupyat-v-minske"
+    },
+    {
+      "category": "Анонсы",
+      "date": "16 декабря 2026",
+      "title": "Спектакль «Морозко» покажут в Минске 3 января",
+      "url": "https://ticketpro.by/ru/posts/announcement/spektakl-morozko-pokazhut-v-minske-3-yanvarya"
+    },
+    {
+      "category": "Анонсы",
+      "date": "15 декабря 2026",
+      "title": "Дельфин выступит во Дворце спорта с новым альбомом",
+      "url": "https://ticketpro.by/ru/posts/announcement/delfin-predstavit-novyj-albom-vo-dvorce-sporta"
+    },
+    {
+      "category": "Анонсы",
+      "date": "15 декабря 2026",
+      "title": "Олег Майами представит акустическую программу «Небыстрое свидание»",
+      "url": "https://ticketpro.by/ru/posts/announcement/oleg-majami-predstavit-akusticheskuyu-programmu-nebystroe-svidanie"
+    },
+    {
+      "category": "Акции",
+      "date": "14 декабря 2026",
+      "title": "Скидка 20% на ледовый мюзикл Ильи Авербуха «Корова на льду»",
+      "url": "https://ticketpro.by/ru/posts/promotion/skidka-20percent-na-ledovyj-myuzikl-ili-averbuha-korova-na-ldu"
+    },
+    {
+      "category": "Анонсы",
+      "date": "14 декабря 2026",
+      "title": "Новогоднюю музыкальную сказку «Тайна снежной капибары» покажут в Минске",
+      "url": "https://ticketpro.by/ru/posts/announcement/novogodnyuyu-muzykalnuyu-skazku-tajna-snezhnoj-kapibary-pokazhut-v-minske"
+    },
+    {
+      "category": "Анонсы",
+      "date": "14 декабря 2026",
+      "title": "Большой сольный концерт группы Morandi в Минске",
+      "url": "https://ticketpro.by/ru/posts/announcement/bolshoj-solnyj-koncert-gruppy-morandi-v-minske"
+    },
+    {
+      "category": "Анонсы",
+      "date": "11 декабря 2026",
+      "title": "МОТ возвращается в Минск с большим сольным концертом",
+      "url": "https://ticketpro.by/ru/posts/announcement/mot-vozvrashaetsya-v-minsk-s-bolshim-solnym-koncertom"
+    },
+    {
+      "category": "Акции",
+      "date": "11 декабря 2026",
+      "title": "Скидка 20% на концерт Big Baby Tape",
+      "url": "https://ticketpro.by/ru/posts/promotion/skidka-20percent-na-koncert-big-baby-tape"
+    },
+    {
+      "category": "Анонсы",
+      "date": "10 декабря 2026",
+      "title": "Спектакль «Осенний роман» по рассказам Ивана Бунина покажут в Минске",
+      "url": "https://ticketpro.by/ru/posts/announcement/spektakl-osennij-roman-po-rasskazam-ivana-bunina-pokazhut-v-minske"
+    }
+  ]
+}
